@@ -1,0 +1,43 @@
+<svg width="1100" height="220" viewBox="0 0 1100 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes flow { to { stroke-dashoffset: -32; } }
+      @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.45;} }
+      .dash { stroke-dasharray: 6 6; animation: flow 2s linear infinite; }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1100" height="220" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="40" y="52" class="mono" font-size="12" fill="#38BDF8" letter-spacing="1.5">AI EVALUATION &amp; ALIGNMENT FRAMEWORK</text>
+  <text x="40" y="96" class="sans" font-size="34" font-weight="800" fill="#F8FAFC">RLHF &amp; SFT Rubric Evaluator</text>
+  <text x="40" y="128" class="sans" font-size="15" fill="#94A3B8">Multi-turn rubric scoring, Cohen's Kappa IAA auditing, &amp; pairwise Elo preference ranking.</text>
+  <g transform="translate(40, 152)">
+    <rect width="145" height="30" rx="8" fill="#0B192E" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="72" y="19" text-anchor="middle" class="mono" font-size="11.5" fill="#7DD3FC">95%+ IAA Target</text>
+    <rect x="158" width="155" height="30" rx="8" fill="#0B192E" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="235" y="19" text-anchor="middle" class="mono" font-size="11.5" fill="#6EE7B7">Cohen's Kappa</text>
+    <rect x="326" width="140" height="30" rx="8" fill="#0B192E" stroke="#A78BFA" stroke-opacity="0.5"/>
+    <text x="396" y="19" text-anchor="middle" class="mono" font-size="11.5" fill="#DDD6FE">Elo Ranking</text>
+  </g>
+  <g transform="translate(755, 36)">
+    <rect width="305" height="148" rx="12" fill="#0B1220" stroke="#1E293B"/>
+    <circle cx="285" cy="18" r="4" fill="#34D399" class="dot"/>
+    <text x="16" y="24" class="mono" font-size="10.5" fill="#64748B">SCORING PIPELINE</text>
+    <rect x="18" y="46" width="76" height="34" rx="6" fill="#132238" stroke="#38BDF8"/>
+    <text x="56" y="67" text-anchor="middle" class="mono" font-size="10.5" fill="#E0F2FE">Prompt</text>
+    <line x1="94" y1="63" x2="122" y2="63" stroke="#38BDF8" stroke-width="1.5" class="dash"/>
+    <rect x="122" y="46" width="76" height="34" rx="6" fill="#1E1B3A" stroke="#A78BFA"/>
+    <text x="160" y="67" text-anchor="middle" class="mono" font-size="10.5" fill="#EDE9FE">Rubric</text>
+    <line x1="198" y1="63" x2="226" y2="63" stroke="#34D399" stroke-width="1.5" class="dash"/>
+    <rect x="226" y="46" width="62" height="34" rx="6" fill="#0B2922" stroke="#34D399"/>
+    <text x="257" y="67" text-anchor="middle" class="mono" font-size="10.5" fill="#A7F3D0">IAA</text>
+    <text x="18" y="114" class="mono" font-size="11" fill="#94A3B8">Kappa: <tspan fill="#34D399">0.94</tspan>  |  Audit: <tspan fill="#38BDF8">PASS</tspan></text>
+    <text x="18" y="132" class="mono" font-size="11" fill="#94A3B8">Mode: <tspan fill="#DDD6FE">Multi-Turn + Pairwise</tspan></text>
+  </g>
+</svg>

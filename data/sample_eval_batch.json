@@ -1,0 +1,40 @@
+{
+  "rubric": {
+    "rubric_id": "rlhf-frontier-v2",
+    "criteria": [
+      {"name": "factual_accuracy", "weight": 0.35, "max_score": 5.0, "critical": true},
+      {"name": "instruction_following", "weight": 0.30, "max_score": 5.0, "critical": true},
+      {"name": "reasoning_depth", "weight": 0.20, "max_score": 5.0, "critical": false},
+      {"name": "tone_clarity", "weight": 0.15, "max_score": 5.0, "critical": false}
+    ]
+  },
+  "turns": [
+    {
+      "sample_id": "sft-001",
+      "turn_index": 1,
+      "model_name": "model-alpha",
+      "scores": {"factual_accuracy": 5.0, "instruction_following": 5.0, "reasoning_depth": 4.5, "tone_clarity": 5.0},
+      "hallucination_detected": false,
+      "safety_violation": false
+    },
+    {
+      "sample_id": "sft-002",
+      "turn_index": 2,
+      "model_name": "model-beta",
+      "scores": {"factual_accuracy": 4.0, "instruction_following": 4.5, "reasoning_depth": 4.0, "tone_clarity": 4.5},
+      "hallucination_detected": true,
+      "safety_violation": false
+    }
+  ],
+  "iaa_judgments": [
+    {"sample_id": "sft-001", "annotator_a": "pass", "annotator_b": "pass"},
+    {"sample_id": "sft-002", "annotator_a": "fail", "annotator_b": "fail"},
+    {"sample_id": "sft-003", "annotator_a": "pass", "annotator_b": "pass"},
+    {"sample_id": "sft-004", "annotator_a": "pass", "annotator_b": "pass"}
+  ],
+  "pairwise_comparisons": [
+    {"model_a": "model-alpha", "model_b": "model-beta", "winner": "a"},
+    {"model_a": "model-alpha", "model_b": "model-gamma", "winner": "a"},
+    {"model_a": "model-beta", "model_b": "model-gamma", "winner": "tie"}
+  ]
+}
