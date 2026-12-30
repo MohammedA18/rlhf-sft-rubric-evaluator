@@ -19,9 +19,10 @@
 
 ### Key Capabilities
 - **Weighted Multi-Turn Rubric Scoring:** Normalize scores across heterogeneous criteria (`factual_accuracy`, `instruction_following`, `reasoning_depth`, `tone_clarity`) with critical threshold gates and automatic hallucination/safety penalties.
+- **SSE Rubrics Builder &amp; Terminal/Compact Bench (`compact_bench`):** Deterministic Senior Software / STEM rubric grading, **AI Terminal Bench**, **Compact Benching**, and **Relay Bench** verification across **Mechanical Engineering**, **Aerospace Engineering**, **Scientific Computing**, **Physics &amp; Mathematics**, **CUDA**, **SWE**, and **Agentic AI**.
 - **IAA Quality Auditing:** Compute exact agreement percentage and **Cohen's Kappa ($\kappa$)** to sustain `95%+` audit accuracy across evaluation cohorts.
 - **Pairwise RLHF Elo Engine:** Convert head-to-head human preference rankings (`win` / `loss` / `tie`) into calibrated model Elo ratings.
-- **Reproducible CLI & CI:** Pure Python standard library (`unittest` + GitHub Actions CI).
+- **Reproducible CLI &amp; CI:** Pure Python standard library (`unittest` + GitHub Actions CI).
 
 ---
 
@@ -29,6 +30,7 @@
 
 ```bash
 PYTHONPATH=src python -m rlhf_evaluator.cli --input data/sample_eval_batch.json
+PYTHONPATH=src python -m compact_bench.cli --input data/terminal_compact_tasks.json
 ```
 
 ### Run Unit Tests

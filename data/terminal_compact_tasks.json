@@ -1,0 +1,21 @@
+{
+  "compact_tasks": [
+    {"task_id": "mech-stress-01", "domain": "mechanical", "expected_value": 125.0, "observed_value": 125.01, "tolerance": 0.05, "terminal_exit_code": 0, "max_steps": 6, "steps_taken": 4},
+    {"task_id": "aero-mach-02", "domain": "aerospace", "expected_value": 0.84, "observed_value": 0.84, "tolerance": 0.01, "terminal_exit_code": 0, "max_steps": 8, "steps_taken": 5},
+    {"task_id": "sci-ode-03", "domain": "scientific_computing", "expected_value": 9.81, "observed_value": 9.808, "tolerance": 0.01, "terminal_exit_code": 0, "max_steps": 8, "steps_taken": 6},
+    {"task_id": "phys-math-04", "domain": "physics_math", "expected_value": 3.1416, "observed_value": 3.1416, "tolerance": 0.001, "terminal_exit_code": 0, "max_steps": 5, "steps_taken": 3},
+    {"task_id": "cuda-occ-05", "domain": "cuda", "expected_value": 100.0, "observed_value": 100.0, "tolerance": 0.5, "terminal_exit_code": 0, "max_steps": 6, "steps_taken": 4},
+    {"task_id": "swe-patch-06", "domain": "swe", "expected_value": 1.0, "observed_value": 1.0, "tolerance": 0.0, "terminal_exit_code": 0, "max_steps": 10, "steps_taken": 7},
+    {"task_id": "agent-cli-07", "domain": "agentic_ai", "expected_value": 1.0, "observed_value": 1.0, "tolerance": 0.0, "terminal_exit_code": 0, "max_steps": 10, "steps_taken": 6}
+  ],
+  "sse_rubric_checks": [
+    {"check_id": "sse-01", "dimension": "correctness", "weight": 0.4, "passed": true, "critical": true},
+    {"check_id": "sse-02", "dimension": "edge_cases", "weight": 0.25, "passed": true, "critical": true},
+    {"check_id": "sse-03", "dimension": "domain_physics", "weight": 0.2, "passed": true, "critical": false},
+    {"check_id": "sse-04", "dimension": "security", "weight": 0.15, "passed": true, "critical": true}
+  ],
+  "relay_turns": [
+    {"step_index": 1, "required_facts": ["Reynolds=4200", "Mach=0.84"], "response_text": "Verified Reynolds=4200 and Mach=0.84 in solver config.", "latency_ms": 180.0, "sla_ms": 500.0},
+    {"step_index": 2, "required_facts": ["Reynolds=4200", "CUDA_BLOCK=256"], "response_text": "Preserved Reynolds=4200 and set CUDA_BLOCK=256.", "latency_ms": 210.0, "sla_ms": 500.0}
+  ]
+}
